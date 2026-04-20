@@ -59,7 +59,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Good resume bullets for this project
+## Porject Usage
 - Built a customer feedback analysis dashboard in Python and Streamlit to transform raw reviews into sentiment trends, issue categories, and action-oriented recommendations.
 - Designed a rule-based text analysis pipeline to classify customer comments by sentiment and business issue area, then exported cleaned results for reporting.
 - Developed an interactive dashboard with file upload, filtering, KPI cards, charts, and CSV export to support business decision-making.
